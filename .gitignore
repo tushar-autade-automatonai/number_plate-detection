@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+myenv/
+venv/
+
+# Large YOLO outputs (VERY IMPORTANT)
+runs/
+*.pt
+*.onnx
+
+# System files
+.DS_Store
+
+# Cache
+*.cache
